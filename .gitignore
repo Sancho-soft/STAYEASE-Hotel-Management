@@ -1,0 +1,15 @@
+# Ignore uploads
+uploads/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.$py.class
+
+# Environments
+.env
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
